@@ -3,7 +3,7 @@
 <package format="3">
 
   <name>ros2_graph_export</name>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <description>Exports ROS node and topic graphs</description>
 
   <maintainer email="lennart.reiher@rwth-aachen.de">Lennart Reiher</maintainer>
