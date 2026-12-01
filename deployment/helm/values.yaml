@@ -1,6 +1,6 @@
 openadservice:
   name: ros2-graph-export
-  image: ghcr.io/openads-project/ros2_graph_export:v1.0.0
+  image: ghcr.io/openads-project/ros2_graph_export:v1.0.1
   env:
     # --- name ------
     NAMESPACE: /

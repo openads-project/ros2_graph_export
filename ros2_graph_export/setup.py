@@ -10,7 +10,7 @@ package_name = "ros2_graph_export"
 
 setup(
     name=package_name,
-    version="1.0.0",
+    version="1.0.1",
     packages=[package_name, f"{package_name}.templates"],
     package_data={"ros2_graph_export": ["templates/*.j2"]},
     include_package_data=True,

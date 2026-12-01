@@ -1,7 +1,7 @@
 services:
 
   ros2-graph-export:
-    image: ghcr.io/openads-project/ros2_graph_export:v1.0.0
+    image: ghcr.io/openads-project/ros2_graph_export:v1.0.1
     environment:
       RMW_IMPLEMENTATION: rmw_fastrtps_cpp
     command: ros2 launch ros2_graph_export ros2_graph_export_launch.py
