@@ -10,13 +10,13 @@ services:
       - ./output/ros_graph.svg:/root/.ros/ros_graph.svg
 
   dummy-publisher:
-    image: rwthika/ros2:jazzy-desktop-full
+    image: rwthika/ros2:jazzy-desktop-full-v26.11b
     environment:
       RMW_IMPLEMENTATION: rmw_fastrtps_cpp
     command: ros2 run demo_nodes_cpp talker --ros-args -r __ns:=/demo
 
   dummy-subscriber:
-    image: rwthika/ros2:jazzy-desktop-full
+    image: rwthika/ros2:jazzy-desktop-full-v26.11b
     environment:
       RMW_IMPLEMENTATION: rmw_fastrtps_cpp
     command: ros2 run demo_nodes_cpp listener --ros-args -r __ns:=/demo
